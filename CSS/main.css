@@ -1,0 +1,160 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+body{
+    background-color: rgb(24, 5, 55);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #fff;
+}
+
+.container{
+    min-width: 400px;
+    min-height: 400px;
+    margin-top: 150px;
+    background-color: rgb(44, 27, 75);
+    display: block;
+    border-radius: 25px;
+    padding: 2rem;
+}
+
+.container h2, label{
+    color: #fff;
+}
+
+.container h2{
+    text-align: center;
+    padding: 1rem;
+    font-size: 40px;
+}
+
+.input-container{
+    display: flex;
+    flex-direction: column;
+    font-size: 32px;
+    padding: 10px;
+    margin: 0 30px;
+}
+
+.input-container label{
+    margin-bottom: 20px;
+}
+
+
+
+.input-container #weight,
+.input-container #height{
+    padding-left: 12px;
+    height: 50px;
+}
+
+#btn-form{
+    display: flex;
+    justify-content: space-between;
+    margin: 0 30px;
+    padding: 30px;
+    
+    
+}
+
+button,
+#form-container [type="submit"],
+#form-container [type="reset"]{
+    width: 45%;
+    height: 50px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+button,
+#form-container [type="submit"]{
+    background-color: #c63708;
+    color: #fff;
+}
+
+#form-container [type="reset"]{
+    background-color: #564b47;
+    color: #fff;
+}
+
+/* tabela */
+
+.hide{
+    display: none !important;
+}
+
+#result-container{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+#imc-number{
+    font-size: 2.4rem;
+    margin-bottom: .6rem;
+}
+
+#imc-info{
+    font-size: 1.43rem;
+    color: #ccc;
+}
+
+#result-container h3{
+    margin-top: 1rem;
+    color: #dfdfdf;
+}
+
+#imc-table{
+    margin: 1.5rem 0 ;
+    font-size: .8rem;
+}
+
+.table-header{
+    font-weight: bold;
+}
+
+.table-header,
+.table-data{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: .5rem;
+    padding-bottom: .5rem;
+    border-bottom: 1px solid #444;
+    text-align: center;
+}
+
+.table-header h4,
+.table-data p{
+    flex: 1;
+}
+
+.table-header h4:nth-child(3),
+.table-data p:nth-child(3){
+    max-width: 80px;
+}
+
+#back-btn{
+    align-self: center;
+}
+
+.good{
+    color: #12db34;
+}
+
+.low{
+    color: #dbce12;
+}
+
+.medium{
+    color: #db6212;
+}
+
+.high{
+    color: #db1912;
+}
